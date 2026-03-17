@@ -14,6 +14,7 @@ Welcome to the project wiki! This is the central hub for all documentation, meet
 | [[Architecture]] | System architecture and tech decisions |
 | [[Meeting Notes]] | Weekly meeting notes and stand-up summaries |
 | [[Sprint 1]] | Sprint 1 backlog, goals, and retrospective |
+| [[Sprint 2]] | Sprint 2 — Steps 1–3, QA reports, metrics |
 
 ## 🏥 Project Overview
 
@@ -39,5 +40,6 @@ An interactive, browser-based tool that guides healthcare professionals through 
 
 - [GitHub Repository](https://github.com/EudaLabs/HealthWithSevgi)
 - [SETUP.md](https://github.com/EudaLabs/HealthWithSevgi/blob/main/SETUP.md)
-- Jira Board: TBD
-- Figma Designs: TBD
+- [Jira Board](https://berfindurualkan.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog)
+- [Figma Designs](https://www.figma.com/design/1K1Dw8PC6P98NZAa30DzII/430-HealthWithSevgi?node-id=0-1)
+- [Live Demo](https://huggingface.co/spaces/0xBatuhan4/HealthWithSevgi)
