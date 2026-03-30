@@ -113,11 +113,12 @@
 | Endocrinology (Diabetes) | RF | 75.3% | 81.5% | 0.82 |
 | Neurology (Parkinson's) | RF | 92.3% | 96.5% | 0.95 |
 
-## QA Test Reports
+## Reports
 
-| Report | Date | Tester | Result |
-|--------|------|--------|--------|
-| [Sprint3 QA Report — 46 Test Cases](Sprint_3_QA_Test_Cases_Styled_v2.docx) | 30.03.2026 | QA Team (Automated + Manual) | 46 PASS / 0 FAIL |
+| Report | Date | Format |
+|--------|------|--------|
+| [Sprint 3 Weekly Progress Report](Sprint3_Weekly_Progress_Report.docx) | 30.03.2026 | DOCX |
+| [Sprint3 QA Report — 46 Test Cases](Sprint_3_QA_Test_Cases_Styled_v2.docx) | 30.03.2026 | DOCX |
 
 ### Test Case Summary
 
