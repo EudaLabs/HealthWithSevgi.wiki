@@ -15,6 +15,7 @@ Welcome to the project wiki! This is the central hub for all documentation, meet
 | [[Meeting Notes]] | Weekly meeting notes and stand-up summaries |
 | [[Sprint 1]] | Sprint 1 backlog, goals, and retrospective |
 | [[Sprint 2]] | Sprint 2 — Steps 1–3, QA reports, metrics |
+| [[Sprint 3]] | Sprint 3 — Steps 4–5, 8 ML models, QA (46 TC) |
 
 ## 🏥 Project Overview
 
@@ -23,7 +24,7 @@ An interactive, browser-based tool that guides healthcare professionals through 
 1. **Clinical Context** — Choose a medical specialty (20 domains)
 2. **Data Exploration** — Upload CSV or use built-in datasets
 3. **Data Preparation** — Handle missing values, normalise, split
-4. **Model & Parameters** — Select from 6 ML models, tune via sliders
+4. **Model & Parameters** — Select from 8 ML models, tune via sliders
 5. **Results** — Performance metrics, confusion matrix, ROC curve
 6. **Explainability** — Feature importance + SHAP explanations
 7. **Ethics & Bias** — Subgroup fairness audit + EU AI Act checklist
