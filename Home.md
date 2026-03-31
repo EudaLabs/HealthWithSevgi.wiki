@@ -16,6 +16,8 @@ Welcome to the project wiki! This is the central hub for all documentation, meet
 | [[Sprint 1]] | Sprint 1 backlog, goals, and retrospective |
 | [[Sprint 2]] | Sprint 2 — Steps 1–3, QA reports, metrics |
 | [[Sprint 3]] | Sprint 3 — Steps 4–5, 8 ML models, QA (46 TC) |
+| [[Sprint 4]] | Sprint 4 — Steps 6–7, Explainability, Ethics & Bias, PDF Certificate |
+| [[Domain Clinical Review]] | Clinical justification table for all 20 medical specialties |
 
 ## 🏥 Project Overview
 
