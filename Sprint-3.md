@@ -117,8 +117,8 @@
 
 | Report | Date | Format |
 |--------|------|--------|
-| [Sprint 3 Weekly Progress Report](Sprint3_Weekly_Progress_Report.docx) | 30.03.2026 | DOCX |
-| [Sprint3 QA Report — 46 Test Cases](Sprint_3_QA_Test_Cases_Styled_v2.docx) | 30.03.2026 | DOCX |
+| [Sprint 3 Weekly Progress Report](Sprint3_Weekly_Progress_Report.pdf) | 30.03.2026 | PDF |
+| [Sprint 3 QA Report — 46 Test Cases](Sprint3_QA_Test_Cases.pdf) | 30.03.2026 | PDF |
 
 ### Test Case Summary
 

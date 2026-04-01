@@ -11,7 +11,7 @@
 | 2 | Column Mapper Modal | Validate → Save → Gate Step 3 | DONE |
 | 3 | Step 3 Before/After Charts | Normalisation bars + SMOTE bars + green banner | DONE |
 | 4 | Test Report — Sprint 2 | PDF (see below) | DONE |
-| 5 | Progress Report | Weekly report | DONE |
+| 5 | Progress Report | [Weekly Progress Report (PDF)](Sprint2_Weekly_Progress_Report.pdf) | DONE |
 
 ## Live Demo
 

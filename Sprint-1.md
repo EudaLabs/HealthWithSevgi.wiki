@@ -1,38 +1,96 @@
 # Sprint 1
 
 **Duration:** Feb 19 – Mar 4, 2026
-**Goal:** Project setup, backlog creation, wireframes, architecture
+**Goal:** Project setup, product backlog creation, wireframes, architecture diagram, and GitHub Wiki
 
 ## Deliverables
 
-| # | Deliverable | Format | Owner | Status |
-|---|-------------|--------|-------|--------|
-| 1 | Team Charter | Google Form | All | ⬜ TODO |
-| 2 | Domain Coverage Plan | 1-page PDF | Efe | ⬜ TODO |
-| 3 | Jira Product Backlog | Min. 20 user stories | Team | ⬜ TODO |
-| 4 | GitHub Repository | README, SETUP, branch protection | Batuhan | ✅ DONE |
-| 5 | GitHub Wiki | Home, Team, Meeting Notes | Berfin | ✅ DONE |
-| 6 | Figma Wireframes | All 7 steps, 20 domain pills | Burak | ⬜ TODO |
-| 7 | Architecture Diagram | Figma/draw.io PDF | Batuhan | ⬜ TODO |
+| # | Deliverable | Format | Status |
+|---|-------------|--------|--------|
+| 1 | Team Charter | [Google Form](https://forms.gle/VUDfi3rfnR4o8dCr6) | DONE |
+| 2 | Domain Coverage Plan | 1-page PDF (20 domains, dataset URLs, target variables) | DONE |
+| 3 | Jira Product Backlog | [Jira Board](https://berfindurualkan.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog) — 25 user stories, 102 story points, Gherkin AC | DONE |
+| 4 | GitHub Repository | [HealthWithSevgi](https://github.com/EudaLabs/HealthWithSevgi) — `README.md`, `SETUP.md`, branch protection | DONE |
+| 5 | GitHub Wiki | [[Home]], [[Team]], [[Meeting Notes]] | DONE |
+| 6 | Figma Wireframes | [Figma — All 7 Steps](https://www.figma.com/design/1K1Dw8PC6P98NZAa30DzII/430-HealthWithSevgi?node-id=0-1) — 20 domain pills, Column Mapper modal, confirmation dialog | DONE |
+| 7 | Architecture Diagram | [[Architecture]] — frontend ↔ backend ↔ ML layers ↔ session storage | DONE |
+
+## Team
+
+| Role | Name | Student ID |
+|------|------|------------|
+| Product Owner + Developer | Efe Çelik | 202128016 |
+| UX Designer | Burak Aydoğmuş | 202128028 |
+| Lead Developer + Scrum Master | Batuhan Bayazıt | 202228008 |
+| Developer | Berat Mert Gökkaya | 202228019 |
+| QA / Documentation Lead | Berfin Duru Alkan | 202228005 |
+
+## Sprint 1 Metrics
+
+| Metric | Target | Result |
+|--------|--------|--------|
+| User Story Count | Minimum 20 user stories | 25 stories — PASS |
+| Gherkin AC Coverage | All stories have Given/When/Then | 100% — PASS |
+| Repository Setup | README + SETUP + branch protection | All configured — PASS |
+| Wiki Pages | Home, Team, Meeting Notes | All created — PASS |
+| Figma Coverage | All 7 steps designed | All 7 steps + domain pills + Column Mapper — PASS |
+| Architecture Diagram | Frontend ↔ Backend ↔ ML layers documented | Documented in Wiki + repo — PASS |
+
+## Repository & Process Setup
+
+- **Branch strategy:** `main` (protected) → `develop` (integration) → `feature/US-XXX` (per story)
+- **PR template:** Linked to Jira user stories (`.github/pull_request_template.md`)
+- **Tech stack confirmed:** React 18 + Vite (frontend), FastAPI (backend), scikit-learn (ML engine)
+- **Deployment target:** Docker + HuggingFace Spaces
+
+## Jira Product Backlog
+
+- 25 user stories across all 7 steps of the ML pipeline
+- Total: 102 story points
+- All stories derived from the course User Manual
+- Acceptance criteria in Gherkin format (`Given / When / Then`)
+- Prioritised using MoSCoW method
+
+## Architecture Overview
+
+```
+Browser (Client)
+  └─ React 18 + Vite Frontend (7-step wizard)
+       │ REST API (JSON)
+       ▼
+  FastAPI Backend
+  ├─ API Routers (/datasets, /preprocess, /train, /explain, /certificate)
+  ├─ ML Services (scikit-learn, imbalanced-learn, SHAP)
+  └─ Session Storage (in-memory, no persistent DB)
+```
+
+Full architecture details: [[Architecture]]
+
+## Key Decisions Made
+
+- **In-memory session storage** — No external database; all user data processed in-memory for privacy
+- **20 clinical domains** — All domains functional across every group's application (course requirement)
+- **Jira for PM** — Backlog, sprint planning, velocity tracking, burndown charts
+- **Figma for design** — Wireframes and high-fidelity mockups for all 7 steps
+- **GitHub Wiki for documentation** — Architecture decisions, meeting notes, sprint reviews
 
 ## Week 2 Demo Agenda (5 min)
 
-1. Team intro: members, roles, Scrum Master, domain coverage
-2. Jira board: epics, top 5 user stories with AC
-3. GitHub repo + Wiki
-4. Figma wireframes: all 7 steps
-5. Architecture diagram
+1. Team introduction — members, roles, Scrum Master, domain coverage plan
+2. Jira board — epics, top 5 user stories with acceptance criteria
+3. GitHub repo structure + Wiki home page
+4. Figma wireframes — all 7 steps, 20 domain pills, Column Mapper modal
+5. Architecture diagram — frontend ↔ backend ↔ ML layers
 
-> ⚠️ Wireframes & architecture must be approved before Sprint 2.
+> **Instructor gate:** Wireframes & architecture must be approved before Sprint 2 coding begins.
 
 ## User Story Standards
 
-**Format:**
-- Title: `US-[number]: [short imperative statement]`
-- Story: `As a [healthcare professional / student], I want to [action], so that [benefit].`
-- Priority: Must Have / Should Have / Could Have / Won't Have (MoSCoW)
-- Acceptance Criteria: Gherkin — `Given [context] / When [action] / Then [expected outcome]`
+- **Title:** `US-[number]: [short imperative statement]`
+- **Story:** `As a [healthcare professional / student], I want to [action], so that [benefit].`
+- **Priority:** Must Have / Should Have / Could Have / Won't Have (MoSCoW)
+- **Acceptance Criteria:** Gherkin — `Given [context] / When [action] / Then [expected outcome]`
 
 ## Deadline
 
-📅 **Wednesday, March 4, 2026 — 13:00** · No late submissions.
+Wednesday, March 4, 2026 — 13:00
