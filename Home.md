@@ -18,6 +18,7 @@ Welcome to the project wiki! This is the central hub for all documentation, meet
 | [[Sprint 2]] | Sprint 2 — Steps 1–3, QA reports, metrics, retrospective |
 | [[Sprint 3]] | Sprint 3 — Steps 4–5, 8 ML models, QA (46 TC), retrospective |
 | [[Sprint 4]] | Sprint 4 — Steps 6–7, Explainability, Ethics & Bias, PDF Certificate, retrospective |
+| [[Sprint 5]] | Sprint 5 — Polish, Lighthouse 93/100, Docker, Gemma 4 insights, user testing, jury |
 | [[Domain Clinical Review]] | Clinical justification table for all 20 medical specialties |
 | [[Clinical Tooltip Review]] | Sprint 3 deliverable — clinical tooltips for all 8 model parameter panels |
 
