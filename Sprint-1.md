@@ -91,6 +91,24 @@ Full architecture details: [[Architecture]]
 - **Priority:** Must Have / Should Have / Could Have / Won't Have (MoSCoW)
 - **Acceptance Criteria:** Gherkin — `Given [context] / When [action] / Then [expected outcome]`
 
+## Retrospective
+
+### Keep
+- Full delivery of the Sprint 1 deliverable checklist — all 7 items DONE on the first review pass.
+- Gherkin Given/When/Then on 100% of the 25 user stories; no backlog cleanup needed mid-sprint.
+- Repo hygiene set **before** coding began — branch protection on `main`, PR template linked to Jira, tech stack confirmed.
+- Architecture diagram and Figma wireframes approved by the instructor gate ahead of Sprint 2.
+
+### Improve
+- Team communication channel was left as "TBD" in [[Team]] — no single source of truth for async decisions during Week 1.
+- Only the Week 1 kickoff was captured in [[Meeting Notes]]; subsequent stand-ups went unrecorded.
+- MoSCoW priorities were assigned, but the criteria (what makes a story "Must" vs "Should") were not documented for future sprints.
+
+### Try
+- Commit to a single async channel (Discord or WhatsApp) in Week 1 of every sprint and pin the link on [[Team]].
+- Log every weekly stand-up on the [[Meeting Notes]] page — even a 4-line summary per meeting beats silence.
+- Add a short "Prioritisation rubric" to the wiki so re-prioritising stories mid-sprint has a consistent rule.
+
 ## Deadline
 
 Wednesday, March 4, 2026 — 13:00

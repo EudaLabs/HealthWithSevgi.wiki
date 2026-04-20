@@ -62,6 +62,24 @@
 - **Before/After bar charts** — Recharts horizontal BarChart for normalisation and SMOTE comparison
 - **HuggingFace deployment** — Docker-based, auto-deployed via GitHub Actions on release
 
+## Retrospective
+
+### Keep
+- Rapid QA turnaround — v1 report (23 PASS / 4 FAIL / 1 PARTIAL) to v2 (28 PASS / 0 FAIL) inside the same sprint window.
+- Closed the Column Mapper bypass bugs (BUG-03, BUG-04) with no regressions before the deadline.
+- Converted every control to dropdowns + slider as the sprint spec required — zero rework at review.
+- Docker-based HuggingFace Spaces deployment wired up and exercised as the demo path.
+
+### Improve
+- Five CSV-validation bugs (BUG-01 minimum rows, BUG-02 no numeric columns, BUG-05 missing chart, plus the bypass bugs) were all caught first by manual QA, not automated tests.
+- QA cycle ran **after** feature merge rather than in parallel — bugs stacked up in v1 instead of being prevented at PR time.
+- Step 3 "Before/After" visuals needed a fix pass (BUG-05) because the apply-then-render flow had no integration test.
+
+### Try
+- Every PR that touches data validation must ship with a failing-path pytest case before merge; block merge otherwise.
+- QA reviews a PR during code review, not only after merge — the Sprint 2 v1 → v2 cycle showed how expensive late QA is.
+- Add an integration test for the prep chart render pipeline so BUG-05-style regressions are caught in CI.
+
 ## Deadline
 
 Wednesday, March 18, 2026 — 13:00

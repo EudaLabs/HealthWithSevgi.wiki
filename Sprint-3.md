@@ -138,6 +138,24 @@
 - **Clinical-first language** — All tooltips and metric explanations written for non-technical healthcare users
 - **Color-coded thresholds** — Green/amber/red system with clinically meaningful cutoffs
 
+## Retrospective
+
+### Keep
+- Delivered **8** ML models — sprint spec was 6. XGBoost and LightGBM were added as stretch goals and still shipped with clinical tooltips and comparison-table support.
+- Debounced auto-retrain (300 ms) held latency under 3 s per model across all 8 algorithms — every performance target PASSed.
+- All 46 QA test cases passed; colour-coded metric thresholds and the FN/FP danger banners landed without rework.
+- Multi-domain verification done on 3 domains (Cardiology, Endocrinology, Neurology) — early evidence the pipeline is truly domain-agnostic.
+
+### Improve
+- Mid-sprint scope change of **+62 SP** (53 tickets added, 3 removed, 33 modified) because 46 QA test-case tickets were created after the sprint started — the burndown chart no longer tells a useful story.
+- Dev stories and QA stories were treated as separate planning phases instead of being paired at sprint planning, which is what produced the scope blow-up.
+- Decision-boundary visualisation is still KNN-only; other models had no viz work planned, so Step 4 feels uneven between tabs.
+
+### Try
+- At sprint planning, every dev user story gets a paired QA test-case story created **in the same session** — no post-hoc QA ticket creation.
+- Freeze sprint scope at the end of planning; any new tickets go to the backlog until the next sprint.
+- Track two burndowns — dev-only and dev+QA — so scope changes from QA don't hide development progress.
+
 ## Deadline
 
 Sunday, March 30, 2026
