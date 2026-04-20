@@ -19,6 +19,8 @@ Welcome to the project wiki! This is the central hub for all documentation, meet
 | [[Sprint 3]] | Sprint 3 — Steps 4–5, 8 ML models, QA (46 TC), retrospective |
 | [[Sprint 4]] | Sprint 4 — Steps 6–7, Explainability, Ethics & Bias, PDF Certificate, retrospective |
 | [[Sprint 5]] | Sprint 5 — Polish, Lighthouse 93/100, Docker, Gemma 4 insights, user testing, jury |
+| [[Final Submission]] | Week 11 jury showcase — checklist, live surfaces, 10-min deck outline, FE prep |
+| [[Accessibility Log]] | Sprint 5 WCAG 2.1 AA fix log — 91 → 100 with before/after diffs |
 | [[Domain Clinical Review]] | Clinical justification table for all 20 medical specialties |
 | [[Clinical Tooltip Review]] | Sprint 3 deliverable — clinical tooltips for all 8 model parameter panels |
 

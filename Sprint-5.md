@@ -9,9 +9,9 @@
 |---|-------------|--------|--------|
 | 1 | Working App — Polished v1.5.x | GitHub + Live Demo | DONE |
 | 2 | Docker Quick Start (`docker compose up` < 30 s) | `docker-compose.yml` + README | DONE |
-| 3 | Lighthouse Audit (Perf ≥ 80, A11y ≥ 85) | [PNG](Sprint5_Lighthouse_Report.png) + JSON | DONE |
+| 3 | Lighthouse Audit (Perf ≥ 80, A11y ≥ 85) | [PNG](Sprint5_Lighthouse_Report.png) · [HTML](Sprint5_Lighthouse.report.html) · [JSON](Sprint5_Lighthouse.report.json) | DONE |
 | 4 | Accessibility Fix Log | [[Accessibility Log]] | DONE |
-| 5 | Brand Identity (logo, favicon, navbar mark) | PNG + SVG | DONE |
+| 5 | Brand Identity (logo, favicon, navbar mark) | [Navbar PNG](Sprint5_Logo_Navbar.png) · [Logo PNG](https://raw.githubusercontent.com/EudaLabs/HealthWithSevgi/main/frontend/public/logo.png) · [Favicon](https://raw.githubusercontent.com/EudaLabs/HealthWithSevgi/main/frontend/public/favicon.ico) | DONE |
 | 6 | LLM-Powered Clinical Insights (Step 7) | Gemma 4 integration | DONE |
 | 7 | JSDoc / docstring coverage ≥ 80% | Code + coverage report | DONE |
 | 8 | MIT License + metadata | `LICENSE` + `package.json` + `pyproject.toml` | DONE |
