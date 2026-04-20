@@ -35,9 +35,10 @@ An interactive, browser-based tool that guides healthcare professionals through 
 
 ## 🛠 Tech Stack
 
-- **Frontend:** React 18 + Vite
-- **Backend:** FastAPI (Python)
-- **ML Engine:** scikit-learn
+- **Frontend:** React 18 + Vite + TypeScript
+- **Backend:** FastAPI (Python 3.12)
+- **ML Engine:** scikit-learn + XGBoost + LightGBM (8 classifiers)
+- **Explainability:** SHAP
 - **PM:** Jira
 - **Design:** Figma
 
