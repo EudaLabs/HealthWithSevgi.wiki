@@ -80,14 +80,14 @@ Applies the Step 3 preprocessing pipeline (split / missing / normalize / SMOTE /
 | `specialty_id`      | string                                             | —       |
 | `target_col`        | string                                             | —       |
 | `test_size`         | float (0.1–0.4)                                    | `0.2`   |
-| `missing_strategy`  | `median` \| `mode` \| `remove`                     | `median` |
+| `missing_strategy`  | `median` \| `mode` \| `drop`                       | `median` |
 | `normalization`     | `zscore` \| `minmax` \| `none`                     | `zscore` |
 | `use_smote`         | bool                                               | `false` |
-| `outlier_handling`  | `none` \| `iqr` \| `zscore`                        | `none`  |
+| `outlier_handling`  | `none` \| `iqr` \| `zscore_clip`                   | `none`  |
 | `session_id`        | string (reuses existing session if provided)        | auto-generated UUID |
 | `file`              | CSV (same limits as `/explore`)                    | built-in dataset |
 
-**Response:** `PrepResponse` — `session_id`, before/after class balance, normalisation stats, SMOTE synthetic count, feature list.
+**Response:** `PrepResponse` — `session_id`, `train_size`, `test_size`, `features_count`, `class_distribution_before`, `class_distribution_after`, `smote_applied`, `normalization_applied`, `norm_samples` (before/after values for a few features).
 
 ---
 
@@ -147,7 +147,7 @@ SHAP-based global feature importance (descending), clinical names, top-feature c
 SHAP waterfall for a single patient — base value, predicted class/probability, and per-feature `shap_value` with plain-language narration. `patient_index` must be within `[0, len(X_test)-1]`.
 
 ### `GET /api/explain/sample-patients/{model_id}` → `SamplePatientsResponse`
-Returns three representative test-set indices: low-risk (min predicted probability), mid-risk (closest to 0.5), and high-risk (max probability).
+Returns three representative patients from the test set — low-risk (min predicted probability), mid-risk (closest to 0.5), and high-risk (max probability). Each entry carries `index`, `risk_level`, `probability`, and a one-line `summary` used in the Step 6 patient dropdown.
 
 ### `POST /api/explain/what-if` → `WhatIfResponse`
 Recomputes predicted probability when a single feature is overridden.
@@ -201,11 +201,18 @@ Errors: `422` if metrics are not available (model never trained) · `500` on LLM
 ### `POST /api/generate-certificate`
 Returns a ReportLab-rendered PDF (`application/pdf`, `Content-Disposition: attachment`) with the active domain, model, six core metrics, bias findings, and checklist state.
 
+**Request body** (`CertificateRequest`):
 ```json
-{ "model_id": "…", "checklist_state": { "model_explainability": true, ... } }
+{
+  "model_id": "…",
+  "session_id": "…",
+  "checklist_state": { "model_explainability": true, "data_transparency": true },
+  "clinician_name": "Healthcare Professional",
+  "institution": "Healthcare Institution"
+}
 ```
 
-Typical generation time: < 1 s (measured 0.69 s in Sprint 4 QA).
+`clinician_name` and `institution` are optional (defaults shown). Typical generation time: < 1 s (measured 0.69 s in Sprint 4 QA).
 
 ---
 
