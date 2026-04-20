@@ -47,7 +47,13 @@
 | Code Documentation (JSDoc + docstring) | ≥ 80 % | **Frontend 100 %, Backend 100 %** — PASS ([frontend](Sprint5_Frontend_JSDoc_Coverage.txt) · [backend](Sprint5_Backend_Docstring_Coverage.txt) · ![badge](Sprint5_Backend_Docstring_Badge.svg)) |
 | Full Domain Coverage | 20 / 20 specialties Step 1–7 | TBD — see [Full Domain Coverage](Sprint5_Full_Domain_Coverage.pdf) |
 
-![Sprint 5 Lighthouse Report](Sprint5_Lighthouse_Report.png)
+**Re-audit (21 Apr 2026) — Perf 91 · A11y 100 · BP 100 · SEO 100**
+
+![Sprint 5 Lighthouse Report — re-audit](Sprint5_Lighthouse_Report.png)
+
+**Baseline (20 Apr 2026, pre-re-audit) — Perf 93 · A11y 100 · BP 96 · SEO 91**
+
+![Sprint 5 Lighthouse Report — baseline](Sprint5_Lighthouse_Report.baseline.png)
 
 ## Polish Work Completed
 
@@ -144,7 +150,8 @@ Full session results, participant quotes, and SUS questionnaire responses land i
 
 | Report | Date | Format |
 |--------|------|--------|
-| [Sprint 5 Lighthouse Report (PNG)](Sprint5_Lighthouse_Report.png) | 20.04.2026 | PNG (visual overview) |
+| [Sprint 5 Lighthouse — re-audit (PNG)](Sprint5_Lighthouse_Report.png) | 21.04.2026 | PNG (91 / 100 / 100 / 100) |
+| [Sprint 5 Lighthouse — baseline (PNG)](Sprint5_Lighthouse_Report.baseline.png) | 20.04.2026 | PNG (93 / 100 / 96 / 91) |
 | Sprint 5 Lighthouse — re-audit (21 Apr, Perf 91 / A11y 100 / BP 100 / SEO 100) | 21.04.2026 | [HTML](Sprint5_Lighthouse.report.html) · [JSON](Sprint5_Lighthouse.report.json) |
 | Sprint 5 Lighthouse — baseline snapshot (20 Apr, Perf 93 / A11y 100 / BP 96 / SEO 91) | 20.04.2026 | [HTML](Sprint5_Lighthouse.report.baseline.html) · [JSON](Sprint5_Lighthouse.report.baseline.json) |
 | [Backend docstring coverage — `interrogate` 100 %](Sprint5_Backend_Docstring_Coverage.txt) | 21.04.2026 | TXT + [badge](Sprint5_Backend_Docstring_Badge.svg) |
