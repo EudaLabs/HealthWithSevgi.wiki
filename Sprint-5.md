@@ -64,8 +64,6 @@
 - Added **GHCR image fallback** — `docker compose up` pulls `ghcr.io/eudalabs/healthwithsevgi:latest` when the local build context is missing.
 - Quick-start docs added to README (`docker compose up` → app on port 7860).
 
-![Docker compose up running](Sprint5_Docker_Running.png)
-
 ### Lighthouse Performance & Accessibility
 - Audited the production build (`pnpm build` + `pnpm preview` on port 4173).
 - Scores (re-audit 21 Apr 2026): Performance **91**, Accessibility **100**, Best Practices **100**, SEO **100** (Chrome 131 headless, Lighthouse latest).
@@ -186,7 +184,6 @@ Full session results, participant quotes, and SUS questionnaire responses land i
 | Sprint 5 Lighthouse — baseline snapshot (20 Apr, Perf 93 / A11y 100 / BP 96 / SEO 91) | 20.04.2026 | [HTML](Sprint5_Lighthouse.report.baseline.html) · [JSON](Sprint5_Lighthouse.report.baseline.json) |
 | [Backend docstring coverage — `interrogate` 100 %](Sprint5_Backend_Docstring_Coverage.txt) | 21.04.2026 | TXT + [badge](Sprint5_Backend_Docstring_Badge.svg) |
 | [Frontend JSDoc coverage — 100 %](Sprint5_Frontend_JSDoc_Coverage.txt) | 21.04.2026 | TXT |
-| [Docker running screenshot](Sprint5_Docker_Running.png) | 20.04.2026 | PNG |
 | [Logo + Navbar screenshot](Sprint5_Logo_Navbar.png) | 20.04.2026 | PNG |
 | [Sprint 5 User Testing Report](Sprint5_User_Testing_Report.pdf) | 27.04.2026 | PDF — P1 (non-CS): 7 / 7 PASS, SUS 90 |
 | [Sprint 5 Consent Form](Sprint5_Consent_Form.pdf) | 27.04.2026 | PDF — signed by participant P1 |
