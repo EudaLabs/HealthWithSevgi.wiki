@@ -32,7 +32,7 @@
 | 9 | Usability video (≤ 5 min) | DONE | [Google Drive — recorded on UserBrain](https://drive.google.com/file/d/1VjD9xwUgDmsVOWn-OX9clYOTsL9FxwGz/view?usp=drive_link) |
 | 10 | Signed consent form | DONE | [Sprint5_Consent_Form.pdf](Sprint5_Consent_Form.pdf) — signed by P1 on 27.04.2026 |
 | 11 | Test reports — all 4 prior sprints | DONE | [Sprint 2 QA](Sprint2_QA_Report_v2_Post-Fix.pdf) · [Sprint 3 QA](Sprint3_QA_Test_Cases.pdf) · [Sprint 4 QA](Sprint4_QA_Full_Pipeline_Test_Report.pdf) · [Sprint 5 Full Domain Coverage](Sprint5_Full_Domain_Coverage.pdf) · [Sprint 5 E2E Regression](Sprint5_E2E_Regression.pdf) |
-| 12 | 10-min final jury slide deck | IN PROGRESS | Owned by team (frontend lead) |
+| 12 | 10-min final jury slide deck | DONE | [HealthWithSevgi_SLIDE.pdf](HealthWithSevgi_SLIDE.pdf) |
 
 ## 10-Minute Jury Presentation Outline *(draft — to be finalised with team)*
 
@@ -56,7 +56,7 @@
 - [ ] **Clean-machine Docker test** — on a throwaway VM/WSL: `docker compose up` from zero, time to first green page, screenshot for report.
 - [ ] **Demo rehearsal** — run Steps 1 → 7 end-to-end for **3 domains** (Endocrinology, Cardiology, Oncology). Log any crash/warning. Target: 4-minute silent walkthrough.
 - [ ] **Figma cleanup** — verify public share link works, organise frames by step, add arrow flow for prototype.
-- [ ] **Slide deck** — 8 slides mapped to the outline above. Export as PDF for submission.
+- [x] **Slide deck** — 8 slides mapped to the outline above, exported as PDF → [HealthWithSevgi_SLIDE.pdf](HealthWithSevgi_SLIDE.pdf).
 - [ ] **Accessibility final-pass** — tab through the entire wizard using only the keyboard, verify focus ring visibility on every interactive element.
 - [ ] **Lighthouse re-audit** (if Perf/SEO/BP fixes are scoped in) — target Perf ≥ 95, SEO = 100, BP ≥ 98. Archive new HTML + JSON.
 
