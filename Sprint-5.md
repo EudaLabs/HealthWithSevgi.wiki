@@ -33,6 +33,21 @@
 - **Docker (GHCR):** `docker run -p 7860:7860 ghcr.io/eudalabs/healthwithsevgi:latest`
 - **Docker Compose:** `docker compose up` → http://localhost:7860
 
+## Project Surfaces
+
+| Surface | Link |
+|---------|------|
+| GitHub Repository | https://github.com/EudaLabs/HealthWithSevgi |
+| GitHub Wiki — Home | https://github.com/EudaLabs/HealthWithSevgi/wiki |
+| Docker Image — GitHub Packages (GHCR) | https://github.com/EudaLabs/HealthWithSevgi/pkgs/container/healthwithsevgi |
+| Figma Wireframes — All 7 Steps | https://www.figma.com/design/1K1Dw8PC6P98NZAa30DzII/430-HealthWithSevgi?node-id=0-1&t=A5k3xtuCwuaFsHMB-1 |
+| Jira — Product Backlog (all sprints) | https://berfindurualkan.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog |
+| Jira — Sprint 1 Backlog | https://berfindurualkan.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog?jql=Sprint%20%3D%2068 |
+| Jira — Sprint 2 Backlog | https://berfindurualkan.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog?jql=Sprint%20%3D%2069 |
+| Jira — Sprint 3 Backlog | https://berfindurualkan.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog?jql=Sprint%20%3D%2070 |
+| Jira — Sprint 4 Backlog | https://berfindurualkan.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog?jql=Sprint%20%3D%2071 |
+| Jira — Sprint 5 Backlog | https://berfindurualkan.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog?jql=Sprint%20%3D%2072 |
+
 ## Sprint 5 Metrics
 
 | Metric | Target | Result |
