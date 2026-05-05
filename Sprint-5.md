@@ -13,7 +13,7 @@
 | 4 | Accessibility Fix Log | [[Accessibility Log]] | DONE |
 | 5 | Brand Identity (logo, favicon, navbar mark) | [Navbar PNG](Sprint5_Logo_Navbar.png) · [Logo PNG](https://raw.githubusercontent.com/EudaLabs/HealthWithSevgi/main/frontend/public/logo.png) · [Favicon](https://raw.githubusercontent.com/EudaLabs/HealthWithSevgi/main/frontend/public/favicon.ico) | DONE |
 | 6 | LLM-Powered Clinical Insights (Step 7) | Gemma 4 integration | DONE |
-| 7 | JSDoc / docstring coverage ≥ 80% | Code + coverage report | **DONE** — frontend [JSDoc 100 %](coverage/frontend-jsdoc-coverage.txt), backend [interrogate 100 %](coverage/backend-docstring-coverage.txt) |
+| 7 | JSDoc / docstring coverage ≥ 80% | Code + coverage report | **DONE** — frontend [JSDoc 100 %](Sprint5_Frontend_JSDoc_Coverage.txt), backend [interrogate 100 %](Sprint5_Backend_Docstring_Coverage.txt) |
 | 8 | MIT License + metadata | `LICENSE` + `package.json` + `pyproject.toml` | DONE |
 | 9 | Sprint 5 Backlog (Jira SCRUM-222..233) | Jira board + [screenshot](Sprint5_Jira_Backlog.jpg) | **DONE** — 12 / 12 stories closed (24 pts) |
 | 10 | Bug Fix Log (Sprint 4 retro → Jira) | Jira filter + [screenshot](Sprint5_BugFix_Log.jpg) | **DONE** — 5 / 5 bugs closed (SCRUM-217..221, 11 pts) |
@@ -22,7 +22,7 @@
 | 13 | Usability Test Video (≤ 5 min) | [Google Drive video](https://drive.google.com/file/d/1VjD9xwUgDmsVOWn-OX9clYOTsL9FxwGz/view?usp=drive_link) | **DONE** — recorded by QA on UserBrain |
 | 14 | Full Domain Coverage (20 specialties E2E) | [PDF](Sprint5_Full_Domain_Coverage.pdf) | **DONE** — 140 / 140 cases pass (20 specialties × 7 steps) |
 | 15 | E2E Regression (3 CSVs, 0 crashes) | [PDF](Sprint5_E2E_Regression.pdf) | **DONE** — 21 / 21 cases pass, 0 crashes |
-| 16 | Week 9 Progress Report | [HTML](Sprint5_Weekly_Progress_Report.html) · [PDF](Sprint5_Weekly_Progress_Report.pdf) | **DONE** — 17 issues / 35 pts; burndown 0 remaining |
+| 16 | Week 9 Progress Report | [HTML](Sprint5_Weekly_Progress_Report.html) | **DONE** — 17 issues / 35 pts; burndown 0 remaining |
 
 > The 10-min jury slide deck is tracked under **Final Submission**, not Sprint 5 — see [[Final Submission]] row #12.
 
@@ -60,7 +60,7 @@
 | Usability Task Completion | ≥ 5 / 7 tasks independently | **7 / 7** — PASS (T1 41 s · T2 59 s · T3 70 s · T4 50 s · T5 80 s · T6 75 s · T7 35 s; no assistance) — see [User Testing Report](Sprint5_User_Testing_Report.pdf) |
 | SUS Score | ≥ 68 | **90** — PASS (10 SUS questions: 10/9/9/9/10/9/9/9/10/6) — see User Testing Report |
 | End-to-End Regression | 0 crashes across 3 CSVs | **0 crashes / 21 cases** — PASS — see [E2E Regression](Sprint5_E2E_Regression.pdf) |
-| Code Documentation (JSDoc + docstring) | ≥ 80 % | **Frontend 100 %, Backend 100 %** — PASS ([frontend](coverage/frontend-jsdoc-coverage.txt) · [backend](coverage/backend-docstring-coverage.txt) · ![badge](coverage/backend-docstring-badge.svg)) |
+| Code Documentation (JSDoc + docstring) | ≥ 80 % | **Frontend 100 %, Backend 100 %** — PASS ([frontend](Sprint5_Frontend_JSDoc_Coverage.txt) · [backend](Sprint5_Backend_Docstring_Coverage.txt) · ![badge](Sprint5_Backend_Docstring_Badge.svg)) |
 | Full Domain Coverage | 20 / 20 specialties Step 1–7 | **20 / 20** — PASS (140 cases, 0 failures) — see [Full Domain Coverage](Sprint5_Full_Domain_Coverage.pdf) |
 | Cross-Browser Compatibility | Chrome / Firefox / Safari / Edge | **4 / 4** — PASS — see [UT-03 audit (SCRUM-229)](https://berfindurualkan.atlassian.net/browse/SCRUM-229) |
 
